@@ -1,0 +1,2 @@
+# Serox-Upscaler
+Upscaler
